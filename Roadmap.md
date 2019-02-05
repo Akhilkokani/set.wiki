@@ -11,4 +11,5 @@ At present, there is no consolidated register/ database of all Startups across I
 3. Startup profile page viewer (Similar from Instagram profile page).
 4. Users can list multiple startups.
 5. Startups can select whether they are hiring or not.
-6. Users can upload their CV and can submit their CV to startups which are hiring.
+6. Users can search startups, people.
+7. Users can upload their CV and can submit their CV to startups which are hiring.
